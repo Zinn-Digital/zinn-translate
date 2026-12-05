@@ -42,6 +42,7 @@ final class Zinn_Translate_Locales {
 		'en' => array( 'name' => 'English', 'native' => 'English', 'dir' => 'ltr' ),
 		'es' => array( 'name' => 'Spanish', 'native' => 'Español', 'dir' => 'ltr' ),
 		'pt-BR' => array( 'name' => 'Portuguese (Brazil)', 'native' => 'Português (Brasil)', 'dir' => 'ltr' ),
+		'pt-PT' => array( 'name' => 'European Portuguese (Portugal)', 'native' => 'Português (Portugal)', 'dir' => 'ltr' ),
 		'fr' => array( 'name' => 'French', 'native' => 'Français', 'dir' => 'ltr' ),
 		'de' => array( 'name' => 'German', 'native' => 'Deutsch', 'dir' => 'ltr' ),
 		'it' => array( 'name' => 'Italian', 'native' => 'Italiano', 'dir' => 'ltr' ),
