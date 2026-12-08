@@ -3,7 +3,7 @@
  * Plugin Name:       Zinn® Translate
  * Plugin URI:        https://zinndigital.com/wordpress-plugins/zinn-translate
  * Description:       Publishes this site in every language you choose, on its own web addresses, with translated slugs, metadata, menus, WooCommerce products, hreflang, per-language sitemaps and llms.txt. Translate with your Zinn Digital® plan or with your own provider key.
- * Version:           2.4.17
+ * Version:           2.4.19
  * Requires at least: 6.6
  * Requires PHP:      8.2
  * Author:            Neil Lock — CEO, Zinn Digital® Ltd
@@ -52,7 +52,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ZINN_TRANSLATE_VERSION', '2.4.17' );
+define( 'ZINN_TRANSLATE_VERSION', '2.4.19' );
 define( 'ZINN_TRANSLATE_FILE', __FILE__ );
 
 /**
@@ -109,6 +109,7 @@ require_once __DIR__ . '/includes/class-zinn-translate-router.php';
 require_once __DIR__ . '/includes/class-zinn-translate-renderer.php';
 require_once __DIR__ . '/includes/class-zinn-translate-switcher.php';
 require_once __DIR__ . '/includes/class-zinn-translate-switcher-widget.php';
+require_once __DIR__ . '/includes/class-zinn-translate-banner.php';
 require_once __DIR__ . '/includes/class-zinn-translate-sitemap.php';
 require_once __DIR__ . '/includes/class-zinn-translate-queue.php';
 // ⛔⛔ THESE THREE LOAD BEFORE `admin-ui`, AND WITHOUT THEM THE SETTINGS SCREEN IS A PHP
@@ -156,6 +157,7 @@ function zinn_translate_boot(): void {
 	( new Zinn_Translate_Renderer() )->hooks();
 	( new Zinn_Translate_SEO() )->hooks();
 	( new Zinn_Translate_Switcher() )->hooks();
+	( new Zinn_Translate_Banner() )->hooks();
 	( new Zinn_Translate_Sitemap() )->hooks();
 	( new Zinn_Translate_WooCommerce() )->hooks();
 	( new Zinn_Translate_Queue() )->hooks();

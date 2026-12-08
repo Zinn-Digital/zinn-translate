@@ -382,118 +382,132 @@ msgid "Include the original language"
 msgstr "യഥാർത്ഥ ഭാഷ ഉൾപ്പെടുത്തുക"
 
 #: includes/class-zinn-translate-admin.php:349
+msgid "Offer visitors their browser language"
+msgstr "സന്ദർശകർക്ക് അവരുടെ ബ്രൗസർ ഭാഷ വാഗ്ദാനം ചെയ്യുക"
+
+#: includes/class-zinn-translate-admin.php:356
 msgid "Add it to this menu"
 msgstr "ഇത് ഈ മെനുവിലേക്ക് ചേർക്കുക"
 
-#: includes/class-zinn-translate-admin.php:350
+#: includes/class-zinn-translate-admin.php:357
 msgid "Only the menu you name here. Nothing is added to any other menu on the site."
 msgstr "നിങ്ങൾ ഇവിടെ പേരുനൽകുന്ന മെനു മാത്രം. സൈറ്റിലെ മറ്റൊരു മെനുവിലേക്കും ഒന്നും ചേർക്കപ്പെടുന്നില്ല."
 
-#: includes/class-zinn-translate-admin.php:400
+#: includes/class-zinn-translate-admin.php:407
 msgid "Accent"
 msgstr "ആക്സന്റ്"
 
-#: includes/class-zinn-translate-admin.php:404
+#: includes/class-zinn-translate-admin.php:411
 msgid "Background"
 msgstr "പശ്ചാത്തലം"
 
-#: includes/class-zinn-translate-admin.php:408
+#: includes/class-zinn-translate-admin.php:415
 msgid "Text"
 msgstr "ടെക്സ്റ്റ്"
 
-#: includes/class-zinn-translate-admin.php:412
+#: includes/class-zinn-translate-admin.php:419
 msgid "Corner radius"
 msgstr "കോണിന്റെ ആരം"
 
-#: includes/class-zinn-translate-admin.php:416
+#: includes/class-zinn-translate-admin.php:423
 msgid "Spacing"
 msgstr "വിടവ്"
 
-#: includes/class-zinn-translate-admin.php:420
+#: includes/class-zinn-translate-admin.php:427
 msgid "Text size"
 msgstr "ടെക്‌സ്റ്റിന്റെ വലിപ്പം"
 
-#: includes/class-zinn-translate-admin.php:447
+#: includes/class-zinn-translate-admin.php:454
 msgid "Do not add it to a menu"
 msgstr "ഇത് മെനുവിലേക്ക് ചേർക്കരുത്"
 
-#: includes/class-zinn-translate-admin.php:468
+#: includes/class-zinn-translate-admin.php:475
 msgid "none"
 msgstr "ഒന്നുമില്ല"
 
 #. translators: %s: comma-separated language names, or "none".
-#: includes/class-zinn-translate-admin.php:471
+#: includes/class-zinn-translate-admin.php:478
 #, php-format
 msgid "On a Zinn Digital® plan you choose the languages to publish on this site's Translation tab in your dashboard, under \"Shown to visitors\". This site checks it every hour. Publishing now: %s."
 msgstr "ഒരു Zinn Digital® പ്ലാനിൽ നിങ്ങളുടെ ഡാഷ്‌ബോർഡിലെ ഈ സൈറ്റിന്റെ വിവർത്തന ടാബിൽ, \"Shown to visitors\" എന്നതിന് കീഴിൽ പ്രസിദ്ധീകരിക്കാനുള്ള ഭാഷകൾ നിങ്ങൾ തിരഞ്ഞെടുക്കുന്നു. ഈ സൈറ്റ് ഓരോ മണിക്കൂറിലും ഇത് പരിശോധിക്കുന്നു. ഇപ്പോൾ പ്രസിദ്ധീകരിക്കുന്നു: %s."
 
 #. translators: %s: comma-separated language names, or "none".
-#: includes/class-zinn-translate-admin.php:474
+#: includes/class-zinn-translate-admin.php:481
 #, php-format
 msgid "On a Zinn Digital® plan you choose the languages to publish on this site's Translation tab in your dashboard. This site has not read that choice yet, so it is still publishing: %s. Check the Site ID and token above."
 msgstr "ഒരു Zinn Digital® പ്ലാനിൽ നിങ്ങളുടെ ഡാഷ്‌ബോർഡിലെ ഈ സൈറ്റിന്റെ വിവർത്തന ടാബിൽ പ്രസിദ്ധീകരിക്കേണ്ട ഭാഷകൾ നിങ്ങൾ തിരഞ്ഞെടുക്കുന്നു. ഈ സൈറ്റ് ഇതുവരെ ആ തിരഞ്ഞെടുപ്പ് വായിച്ചിട്ടില്ല, അതിനാൽ ഇത് ഇപ്പോഴും പ്രസിദ്ധീകരിക്കുന്നു: %s. മുകളിലുള്ള സൈറ്റ് ഐഡിയും ടോക്കണും പരിശോധിക്കുക."
 
-#: includes/class-zinn-translate-admin.php:525
+#: includes/class-zinn-translate-admin.php:532
 msgid "Edit any translation here. An edited translation is kept exactly as you wrote it and is never overwritten when the page is translated again."
 msgstr "ഏതൊരു വിവർത്തനവും ഇവിടെ എഡിറ്റ് ചെയ്യുക. എഡിറ്റ് ചെയ്‌ത വിവർത്തനം നിങ്ങൾ എഴുതിയതുപോലെ തന്നെ നിലനിർത്തും, പേജ് വീണ്ടും വിവർത്തനം ചെയ്യുമ്പോൾ ഒരിക്കലും മാറ്റിയെഴുതപ്പെടുകയുമില്ല."
 
-#: includes/class-zinn-translate-admin.php:546
+#: includes/class-zinn-translate-admin.php:553
 msgid "Every language"
 msgstr "എല്ലാ ഭാഷകളും"
 
-#: includes/class-zinn-translate-admin.php:553
+#: includes/class-zinn-translate-admin.php:560
 msgid "Search translations"
 msgstr "വിവർത്തനങ്ങൾ തിരയുക"
 
-#: includes/class-zinn-translate-admin.php:554
+#: includes/class-zinn-translate-admin.php:561
 msgid "Filter"
 msgstr "ഫിൽട്ടർ ചെയ്യുക"
 
-#: includes/class-zinn-translate-admin.php:559
+#: includes/class-zinn-translate-admin.php:566
 msgid "Content"
 msgstr "ഉള്ളടക്കം"
 
-#: includes/class-zinn-translate-admin.php:560
+#: includes/class-zinn-translate-admin.php:567
 #: includes/class-zinn-translate-switcher.php:329
 msgid "Language"
 msgstr "ഭാഷ"
 
-#: includes/class-zinn-translate-admin.php:561
+#: includes/class-zinn-translate-admin.php:568
 msgid "Translation"
 msgstr "വിവർത്തനം"
 
-#: includes/class-zinn-translate-admin.php:562
+#: includes/class-zinn-translate-admin.php:569
 msgid "Status"
 msgstr "നില"
 
-#: includes/class-zinn-translate-admin.php:563
-#: includes/class-zinn-translate-admin.php:582
+#: includes/class-zinn-translate-admin.php:570
+#: includes/class-zinn-translate-admin.php:589
 msgid "Save"
 msgstr "സംരക്ഷിക്കുക"
 
-#: includes/class-zinn-translate-admin.php:568
+#: includes/class-zinn-translate-admin.php:575
 msgid "Nothing translated yet. Publish a language and translation starts in the background."
 msgstr "ഇതുവരെ ഒന്നും വിവർത്തനം ചെയ്തിട്ടില്ല. ഒരു ഭാഷ പ്രസിദ്ധീകരിക്കുക, പശ്ചാത്തലത്തിൽ വിവർത്തനം ആരംഭിക്കും."
 
-#: includes/class-zinn-translate-admin.php:601
+#: includes/class-zinn-translate-admin.php:608
 msgid "These addresses are live. Open any of them to check it, and submit the sitemap index to Google Search Console."
 msgstr "ഈ വിലാസങ്ങൾ ലൈവ് ആണ്. ഇത് പരിശോധിക്കുന്നതിനായി അവയിൽ ഏതെങ്കിലും ഒന്ന് തുറക്കുക, ഒപ്പം സൈറ്റ്മാപ്പ് സൂചിക Google Search Console-ലേക്ക് സമർപ്പിക്കുക."
 
-#: includes/class-zinn-translate-admin.php:622
+#: includes/class-zinn-translate-admin.php:629
 msgid "You are not allowed to edit translations on this site."
 msgstr "ഈ സൈറ്റിലെ വിവർത്തനങ്ങൾ തിരുത്താൻ നിങ്ങൾക്ക് അനുമതിയില്ല."
 
-#: includes/class-zinn-translate-admin.php:650
+#: includes/class-zinn-translate-admin.php:657
 msgid "Edited by you — kept"
 msgstr "നിങ്ങൾ എഡിറ്റ് ചെയ്‌തത് — നിലനിർത്തി"
 
-#: includes/class-zinn-translate-admin.php:652
+#: includes/class-zinn-translate-admin.php:659
 msgid "Source changed — will be redone"
 msgstr "ഉറവിടം മാറി — വീണ്ടും ചെയ്യപ്പെടും"
 
-#: includes/class-zinn-translate-admin.php:654
+#: includes/class-zinn-translate-admin.php:661
 msgid "Up to date"
 msgstr "ഏറ്റവും പുതിയത്"
+
+#: includes/class-zinn-translate-banner.php:36
+msgctxt "language banner"
+msgid "Read this page in"
+msgstr "ഈ പേജ് ഈ ഭാഷയിൽ വായിക്കുക:"
+
+#: includes/class-zinn-translate-banner.php:37
+msgctxt "language banner"
+msgid "Close"
+msgstr "അടയ്ക്കുക"
 
 #: includes/class-zinn-translate-connection.php:58
 msgid "Connected"

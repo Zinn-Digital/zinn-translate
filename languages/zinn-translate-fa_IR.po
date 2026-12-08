@@ -382,118 +382,132 @@ msgid "Include the original language"
 msgstr "شامل کردن زبان اصلی"
 
 #: includes/class-zinn-translate-admin.php:349
+msgid "Offer visitors their browser language"
+msgstr "ارائه زبان مرورگر به بازدیدکنندگان"
+
+#: includes/class-zinn-translate-admin.php:356
 msgid "Add it to this menu"
 msgstr "آن را به این فهرست اضافه کنید"
 
-#: includes/class-zinn-translate-admin.php:350
+#: includes/class-zinn-translate-admin.php:357
 msgid "Only the menu you name here. Nothing is added to any other menu on the site."
 msgstr "فقط منویی که در اینجا نام می‌برید. هیچ موردی به منوهای دیگر سایت افزوده نمی‌شود."
 
-#: includes/class-zinn-translate-admin.php:400
+#: includes/class-zinn-translate-admin.php:407
 msgid "Accent"
 msgstr "تأکید"
 
-#: includes/class-zinn-translate-admin.php:404
+#: includes/class-zinn-translate-admin.php:411
 msgid "Background"
 msgstr "پس‌زمینه"
 
-#: includes/class-zinn-translate-admin.php:408
+#: includes/class-zinn-translate-admin.php:415
 msgid "Text"
 msgstr "متن"
 
-#: includes/class-zinn-translate-admin.php:412
+#: includes/class-zinn-translate-admin.php:419
 msgid "Corner radius"
 msgstr "شعاع گوشه"
 
-#: includes/class-zinn-translate-admin.php:416
+#: includes/class-zinn-translate-admin.php:423
 msgid "Spacing"
 msgstr "فاصله‌گذاری"
 
-#: includes/class-zinn-translate-admin.php:420
+#: includes/class-zinn-translate-admin.php:427
 msgid "Text size"
 msgstr "اندازه متن"
 
-#: includes/class-zinn-translate-admin.php:447
+#: includes/class-zinn-translate-admin.php:454
 msgid "Do not add it to a menu"
 msgstr "آن را به فهرست اضافه نکنید"
 
-#: includes/class-zinn-translate-admin.php:468
+#: includes/class-zinn-translate-admin.php:475
 msgid "none"
 msgstr "هیچ‌کدام"
 
 #. translators: %s: comma-separated language names, or "none".
-#: includes/class-zinn-translate-admin.php:471
+#: includes/class-zinn-translate-admin.php:478
 #, php-format
 msgid "On a Zinn Digital® plan you choose the languages to publish on this site's Translation tab in your dashboard, under \"Shown to visitors\". This site checks it every hour. Publishing now: %s."
 msgstr "در طرح Zinn Digital®، شما زبان‌های مورد نظر برای انتشار را در برگهٔ ترجمه در پیشخوان این سایت، زیر «Shown to visitors» انتخاب می‌کنید. این سایت آن را هر ساعت بررسی می‌کند. در حال انتشار: %s."
 
 #. translators: %s: comma-separated language names, or "none".
-#: includes/class-zinn-translate-admin.php:474
+#: includes/class-zinn-translate-admin.php:481
 #, php-format
 msgid "On a Zinn Digital® plan you choose the languages to publish on this site's Translation tab in your dashboard. This site has not read that choice yet, so it is still publishing: %s. Check the Site ID and token above."
 msgstr "در طرح Zinn Digital®، زبان‌های مورد نظر برای انتشار را در برگه ترجمه این سایت در پیشخوان خود انتخاب می‌کنید. این سایت هنوز این انتخاب را نخوانده است، بنابراین همچنان در حال انتشار این موارد است: %s. شناسه سایت و توکن بالا را بررسی کنید."
 
-#: includes/class-zinn-translate-admin.php:525
+#: includes/class-zinn-translate-admin.php:532
 msgid "Edit any translation here. An edited translation is kept exactly as you wrote it and is never overwritten when the page is translated again."
 msgstr "هر ترجمه‌ای را در اینجا ویرایش کنید. یک ترجمه ویرایش‌شده دقیقاً همان‌طور که نوشته‌اید حفظ می‌شود و هرگز با ترجمه مجدد صفحه بازنویسی نخواهد شد."
 
-#: includes/class-zinn-translate-admin.php:546
+#: includes/class-zinn-translate-admin.php:553
 msgid "Every language"
 msgstr "همه زبان‌ها"
 
-#: includes/class-zinn-translate-admin.php:553
+#: includes/class-zinn-translate-admin.php:560
 msgid "Search translations"
 msgstr "جستجوی ترجمه‌ها"
 
-#: includes/class-zinn-translate-admin.php:554
+#: includes/class-zinn-translate-admin.php:561
 msgid "Filter"
 msgstr "صافی"
 
-#: includes/class-zinn-translate-admin.php:559
+#: includes/class-zinn-translate-admin.php:566
 msgid "Content"
 msgstr "محتوا"
 
-#: includes/class-zinn-translate-admin.php:560
+#: includes/class-zinn-translate-admin.php:567
 #: includes/class-zinn-translate-switcher.php:329
 msgid "Language"
 msgstr "زبان"
 
-#: includes/class-zinn-translate-admin.php:561
+#: includes/class-zinn-translate-admin.php:568
 msgid "Translation"
 msgstr "ترجمه"
 
-#: includes/class-zinn-translate-admin.php:562
+#: includes/class-zinn-translate-admin.php:569
 msgid "Status"
 msgstr "وضعیت"
 
-#: includes/class-zinn-translate-admin.php:563
-#: includes/class-zinn-translate-admin.php:582
+#: includes/class-zinn-translate-admin.php:570
+#: includes/class-zinn-translate-admin.php:589
 msgid "Save"
 msgstr "ذخیره"
 
-#: includes/class-zinn-translate-admin.php:568
+#: includes/class-zinn-translate-admin.php:575
 msgid "Nothing translated yet. Publish a language and translation starts in the background."
 msgstr "هنوز چیزی ترجمه نشده است. زبانی را منتشر کنید و ترجمه در پس‌زمینه آغاز خواهد شد."
 
-#: includes/class-zinn-translate-admin.php:601
+#: includes/class-zinn-translate-admin.php:608
 msgid "These addresses are live. Open any of them to check it, and submit the sitemap index to Google Search Console."
 msgstr "این نشانی‌ها فعال هستند. برای بررسی هر یک از آن‌ها را باز کنید و نمایه نقشه سایت را به Google Search Console ارسال نمایید."
 
-#: includes/class-zinn-translate-admin.php:622
+#: includes/class-zinn-translate-admin.php:629
 msgid "You are not allowed to edit translations on this site."
 msgstr "شما مجاز به ویرایش ترجمه‌ها در این سایت نیستید."
 
-#: includes/class-zinn-translate-admin.php:650
+#: includes/class-zinn-translate-admin.php:657
 msgid "Edited by you — kept"
 msgstr "ویرایش‌شده توسط شما — نگه‌داشته شد"
 
-#: includes/class-zinn-translate-admin.php:652
+#: includes/class-zinn-translate-admin.php:659
 msgid "Source changed — will be redone"
 msgstr "منبع تغییر کرد — دوباره انجام خواهد شد"
 
-#: includes/class-zinn-translate-admin.php:654
+#: includes/class-zinn-translate-admin.php:661
 msgid "Up to date"
 msgstr "به‌روز"
+
+#: includes/class-zinn-translate-banner.php:36
+msgctxt "language banner"
+msgid "Read this page in"
+msgstr "خواندن این صفحه به زبانِ"
+
+#: includes/class-zinn-translate-banner.php:37
+msgctxt "language banner"
+msgid "Close"
+msgstr "بستن"
 
 #: includes/class-zinn-translate-connection.php:58
 msgid "Connected"

@@ -1,0 +1,29 @@
+.zinn-translate-banner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5em;
+	padding-block: 0.6em;
+	padding-inline: 1em;
+	background: #1d2327;
+	color: #fff;
+	font: 14px/1.4 system-ui, sans-serif;
+}
+
+.zinn-translate-banner a {
+	color: #fff;
+	font-weight: 600;
+	text-decoration: underline;
+}
+
+.zinn-translate-banner button {
+	margin-inline-start: 0.5em;
+	padding: 0 0.4em;
+	border: 0;
+	background: none;
+	color: inherit;
+	font-size: 1.4em;
+	line-height: 1;
+	cursor: pointer;
+}

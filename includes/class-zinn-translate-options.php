@@ -106,6 +106,7 @@ final class Zinn_Translate_Options {
 			'switcher_show_flags'   => false,
 			'switcher_show_current' => true,
 			'switcher_show_source'  => true,
+			'language_banner'       => true,
 		);
 	}
 

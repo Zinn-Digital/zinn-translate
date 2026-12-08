@@ -381,118 +381,132 @@ msgid "Include the original language"
 msgstr "Забони аслиро дохил кунед"
 
 #: includes/class-zinn-translate-admin.php:349
+msgid "Offer visitors their browser language"
+msgstr "Ба меҳмонон забони браузери онҳоро пешниҳод кунед"
+
+#: includes/class-zinn-translate-admin.php:356
 msgid "Add it to this menu"
 msgstr "Онро ба ин меню илова кунед"
 
-#: includes/class-zinn-translate-admin.php:350
+#: includes/class-zinn-translate-admin.php:357
 msgid "Only the menu you name here. Nothing is added to any other menu on the site."
 msgstr "Танҳо ҳамон менюе, ки шумо дар ин ҷо ном мебаред. Ба ягон менюи дигари сомона чизе илова карда намешавад."
 
-#: includes/class-zinn-translate-admin.php:400
+#: includes/class-zinn-translate-admin.php:407
 msgid "Accent"
 msgstr "Зада"
 
-#: includes/class-zinn-translate-admin.php:404
+#: includes/class-zinn-translate-admin.php:411
 msgid "Background"
 msgstr "Паси нақша"
 
-#: includes/class-zinn-translate-admin.php:408
+#: includes/class-zinn-translate-admin.php:415
 msgid "Text"
 msgstr "Матн"
 
-#: includes/class-zinn-translate-admin.php:412
+#: includes/class-zinn-translate-admin.php:419
 msgid "Corner radius"
 msgstr "Радиуси кунҷ"
 
-#: includes/class-zinn-translate-admin.php:416
+#: includes/class-zinn-translate-admin.php:423
 msgid "Spacing"
 msgstr "Фосила"
 
-#: includes/class-zinn-translate-admin.php:420
+#: includes/class-zinn-translate-admin.php:427
 msgid "Text size"
 msgstr "Андозаи матн"
 
-#: includes/class-zinn-translate-admin.php:447
+#: includes/class-zinn-translate-admin.php:454
 msgid "Do not add it to a menu"
 msgstr "Онро ба меню илова накунед"
 
-#: includes/class-zinn-translate-admin.php:468
+#: includes/class-zinn-translate-admin.php:475
 msgid "none"
 msgstr "ҳеҷ"
 
 #. translators: %s: comma-separated language names, or "none".
-#: includes/class-zinn-translate-admin.php:471
+#: includes/class-zinn-translate-admin.php:478
 #, php-format
 msgid "On a Zinn Digital® plan you choose the languages to publish on this site's Translation tab in your dashboard, under \"Shown to visitors\". This site checks it every hour. Publishing now: %s."
 msgstr "Дар нақшаи Zinn Digital® шумо забонҳоро барои нашр дар ҷадвали Тарҷумаи ин сомона дар панели идораи худ, зери «Ба меҳмонон намоиш дода мешавад» интихоб мекунед. Ин сомона онро ҳар соат месанҷад. Ҳоло нашр мешавад: %s."
 
 #. translators: %s: comma-separated language names, or "none".
-#: includes/class-zinn-translate-admin.php:474
+#: includes/class-zinn-translate-admin.php:481
 #, php-format
 msgid "On a Zinn Digital® plan you choose the languages to publish on this site's Translation tab in your dashboard. This site has not read that choice yet, so it is still publishing: %s. Check the Site ID and token above."
 msgstr "Дар тарофаи Zinn Digital® шумо забонҳоро барои нашр дар бахши Тарҷумаи ин сайт дар панели идораи худ интихоб мекунед. Ин сайт то ҳол он интихобро нахондааст, бинобар ин он ҳоло ҳам нашр мекунад: %s. ID-и сайт ва токени болоро санҷед."
 
-#: includes/class-zinn-translate-admin.php:525
+#: includes/class-zinn-translate-admin.php:532
 msgid "Edit any translation here. An edited translation is kept exactly as you wrote it and is never overwritten when the page is translated again."
 msgstr "Ҳар гуна тарҷумаро дар ин ҷо таҳрир кунед. Тарҷумаи таҳриршуда маҳз ҳамон тавре ки шумо навиштаед нигоҳ дошта мешавад ва ҳангоми тарҷумаи дубораи саҳифа ҳеҷ гоҳ аз нав навишта намешавад."
 
-#: includes/class-zinn-translate-admin.php:546
+#: includes/class-zinn-translate-admin.php:553
 msgid "Every language"
 msgstr "Ҳамаи забонҳо"
 
-#: includes/class-zinn-translate-admin.php:553
+#: includes/class-zinn-translate-admin.php:560
 msgid "Search translations"
 msgstr "Ҷустуҷӯи тарҷумаҳо"
 
-#: includes/class-zinn-translate-admin.php:554
+#: includes/class-zinn-translate-admin.php:561
 msgid "Filter"
 msgstr "Филтр"
 
-#: includes/class-zinn-translate-admin.php:559
+#: includes/class-zinn-translate-admin.php:566
 msgid "Content"
 msgstr "Муҳтаво"
 
-#: includes/class-zinn-translate-admin.php:560
+#: includes/class-zinn-translate-admin.php:567
 #: includes/class-zinn-translate-switcher.php:329
 msgid "Language"
 msgstr "Забон"
 
-#: includes/class-zinn-translate-admin.php:561
+#: includes/class-zinn-translate-admin.php:568
 msgid "Translation"
 msgstr "Тарҷума"
 
-#: includes/class-zinn-translate-admin.php:562
+#: includes/class-zinn-translate-admin.php:569
 msgid "Status"
 msgstr "Вазъият"
 
-#: includes/class-zinn-translate-admin.php:563
-#: includes/class-zinn-translate-admin.php:582
+#: includes/class-zinn-translate-admin.php:570
+#: includes/class-zinn-translate-admin.php:589
 msgid "Save"
 msgstr "Захира кардан"
 
-#: includes/class-zinn-translate-admin.php:568
+#: includes/class-zinn-translate-admin.php:575
 msgid "Nothing translated yet. Publish a language and translation starts in the background."
 msgstr "Ҳанӯз чизе тарҷума нашудааст. Забонеро интишор кунед ва тарҷума дар замина оғоз мешавад."
 
-#: includes/class-zinn-translate-admin.php:601
+#: includes/class-zinn-translate-admin.php:608
 msgid "These addresses are live. Open any of them to check it, and submit the sitemap index to Google Search Console."
 msgstr "Ин суроғаҳо фаъоланд. Барои санҷидани он яке аз онҳоро боз кунед ва шохиси харитаи сомонаро ба Google Search Console фиристед."
 
-#: includes/class-zinn-translate-admin.php:622
+#: includes/class-zinn-translate-admin.php:629
 msgid "You are not allowed to edit translations on this site."
 msgstr "Шумо иҷозати таҳрири тарҷумаҳоро дар ин сомона надоред."
 
-#: includes/class-zinn-translate-admin.php:650
+#: includes/class-zinn-translate-admin.php:657
 msgid "Edited by you — kept"
 msgstr "Аз ҷониби шумо таҳрир шуд — нигоҳ дошта шуд"
 
-#: includes/class-zinn-translate-admin.php:652
+#: includes/class-zinn-translate-admin.php:659
 msgid "Source changed — will be redone"
 msgstr "Сарчашма тағйир ёфт — аз нав иҷро мешавад"
 
-#: includes/class-zinn-translate-admin.php:654
+#: includes/class-zinn-translate-admin.php:661
 msgid "Up to date"
 msgstr "Навсозишуда"
+
+#: includes/class-zinn-translate-banner.php:36
+msgctxt "language banner"
+msgid "Read this page in"
+msgstr "Ин саҳифаро бо чунин забон хонед:"
+
+#: includes/class-zinn-translate-banner.php:37
+msgctxt "language banner"
+msgid "Close"
+msgstr "Пӯшидан"
 
 #: includes/class-zinn-translate-connection.php:58
 msgid "Connected"

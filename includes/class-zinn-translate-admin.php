@@ -344,6 +344,13 @@ final class Zinn_Translate_Admin {
 						'sanitize' => 'bool',
 					),
 					array(
+						'key'      => 'language_banner',
+						'type'     => 'toggle',
+						'label'    => __( 'Offer visitors their browser language', 'zinn-translate' ),
+						'default'  => true,
+						'sanitize' => 'bool',
+					),
+					array(
 						'key'         => 'switcher_menu',
 						'type'        => 'select',
 						'label'       => __( 'Add it to this menu', 'zinn-translate' ),

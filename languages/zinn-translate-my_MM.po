@@ -381,118 +381,132 @@ msgid "Include the original language"
 msgstr "မူရင်းဘာသာစကားကို ထည့်သွင်းပါ"
 
 #: includes/class-zinn-translate-admin.php:349
+msgid "Offer visitors their browser language"
+msgstr "လာရောက်ကြည့်ရှုသူများထံ ၎င်းတို့၏ ဘရောက်ဆာဘာသာစကားကို ကမ်းလှမ်းပါ"
+
+#: includes/class-zinn-translate-admin.php:356
 msgid "Add it to this menu"
 msgstr "၎င်းကို ဤမီနူးသို့ ထည့်ပါ"
 
-#: includes/class-zinn-translate-admin.php:350
+#: includes/class-zinn-translate-admin.php:357
 msgid "Only the menu you name here. Nothing is added to any other menu on the site."
 msgstr "ဤနေရာတွင် သင်အမည်ပေးထားသော မီနူးသာလျှင် ဖြစ်သည်။ ဆိုဒ်ပေါ်ရှိ အခြားမည်သည့်မီနူးတွင်မျှ မည်သည့်အရာကိုမျှ ထည့်သွင်းမည်မဟုတ်ပါ။"
 
-#: includes/class-zinn-translate-admin.php:400
+#: includes/class-zinn-translate-admin.php:407
 msgid "Accent"
 msgstr "အသံထွက်"
 
-#: includes/class-zinn-translate-admin.php:404
+#: includes/class-zinn-translate-admin.php:411
 msgid "Background"
 msgstr "နောက်ခံ"
 
-#: includes/class-zinn-translate-admin.php:408
+#: includes/class-zinn-translate-admin.php:415
 msgid "Text"
 msgstr "စာသား"
 
-#: includes/class-zinn-translate-admin.php:412
+#: includes/class-zinn-translate-admin.php:419
 msgid "Corner radius"
 msgstr "ထောင့်အချင်းဝက်"
 
-#: includes/class-zinn-translate-admin.php:416
+#: includes/class-zinn-translate-admin.php:423
 msgid "Spacing"
 msgstr "ကြားအကွာအဝေး"
 
-#: includes/class-zinn-translate-admin.php:420
+#: includes/class-zinn-translate-admin.php:427
 msgid "Text size"
 msgstr "စာသားအရွယ်အစား"
 
-#: includes/class-zinn-translate-admin.php:447
+#: includes/class-zinn-translate-admin.php:454
 msgid "Do not add it to a menu"
 msgstr "၎င်းကို မီနူးထဲသို့ မထည့်ပါနှင့်"
 
-#: includes/class-zinn-translate-admin.php:468
+#: includes/class-zinn-translate-admin.php:475
 msgid "none"
 msgstr "မရှိ"
 
 #. translators: %s: comma-separated language names, or "none".
-#: includes/class-zinn-translate-admin.php:471
+#: includes/class-zinn-translate-admin.php:478
 #, php-format
 msgid "On a Zinn Digital® plan you choose the languages to publish on this site's Translation tab in your dashboard, under \"Shown to visitors\". This site checks it every hour. Publishing now: %s."
 msgstr "Zinn Digital® အစီအစဉ်တွင် ဤဆိုက်၏ ဒက်ရှ်ဘုတ်ရှိ ဘာသာပြန်တက်ဘ်မှတစ်ဆင့် \"Shown to visitors\" အောက်တွင် လွှင့်တင်မည့် ဘာသာစကားများကို သင်ရွေးချယ်နိုင်သည်။ ဤဆိုက်သည် ၎င်းကို နာရီတိုင်း စစ်ဆေးသည်။ ယခု လွှင့်တင်နေသည်- %s။"
 
 #. translators: %s: comma-separated language names, or "none".
-#: includes/class-zinn-translate-admin.php:474
+#: includes/class-zinn-translate-admin.php:481
 #, php-format
 msgid "On a Zinn Digital® plan you choose the languages to publish on this site's Translation tab in your dashboard. This site has not read that choice yet, so it is still publishing: %s. Check the Site ID and token above."
 msgstr "Zinn Digital® အစီအစဉ်တွင် သင်၏ ဒက်ရှ်ဘုတ်ရှိ ဤဆိုက်၏ ဘာသာပြန်ခြင်း တက်ဘ်ပေါ်တွင် လွှင့်တင်ရန် ဘာသာစကားများကို သင်ရွေးချယ်သည်။ ဤဆိုက်သည် ထိုရွေးချယ်မှုကို မဖတ်ရသေးပါ၊ ထို့ကြောင့် ၎င်းသည် လွှင့်တင်နေဆဲဖြစ်သည်- %s။ အထက်ပါ ဆိုက် ID နှင့် တိုကင်ကို စစ်ဆေးပါ။"
 
-#: includes/class-zinn-translate-admin.php:525
+#: includes/class-zinn-translate-admin.php:532
 msgid "Edit any translation here. An edited translation is kept exactly as you wrote it and is never overwritten when the page is translated again."
 msgstr "မည်သည့်ဘာသာပြန်ကိုမဆို ဤနေရာတွင် တည်းဖြတ်ပါ။ တည်းဖြတ်ထားသော ဘာသာပြန်ချက်ကို သင်ရေးသားခဲ့သည့်အတိုင်း အတိအကျ သိမ်းဆည်းထားမည်ဖြစ်ပြီး စာမျက်နှာကို ထပ်မံဘာသာပြန်သည့်အခါ မည်သည့်အခါမျှ အစားထိုးရေးသားမည် မဟုတ်ပါ။"
 
-#: includes/class-zinn-translate-admin.php:546
+#: includes/class-zinn-translate-admin.php:553
 msgid "Every language"
 msgstr "ဘာသာစကားအားလုံး"
 
-#: includes/class-zinn-translate-admin.php:553
+#: includes/class-zinn-translate-admin.php:560
 msgid "Search translations"
 msgstr "ဘာသာပြန်များကို ရှာဖွေပါ"
 
-#: includes/class-zinn-translate-admin.php:554
+#: includes/class-zinn-translate-admin.php:561
 msgid "Filter"
 msgstr "စစ်ထုတ်ရန်"
 
-#: includes/class-zinn-translate-admin.php:559
+#: includes/class-zinn-translate-admin.php:566
 msgid "Content"
 msgstr "အကြောင်းအရာ"
 
-#: includes/class-zinn-translate-admin.php:560
+#: includes/class-zinn-translate-admin.php:567
 #: includes/class-zinn-translate-switcher.php:329
 msgid "Language"
 msgstr "ဘာသာစကား"
 
-#: includes/class-zinn-translate-admin.php:561
+#: includes/class-zinn-translate-admin.php:568
 msgid "Translation"
 msgstr "ဘာသာပြန်"
 
-#: includes/class-zinn-translate-admin.php:562
+#: includes/class-zinn-translate-admin.php:569
 msgid "Status"
 msgstr "အခြေအနေ"
 
-#: includes/class-zinn-translate-admin.php:563
-#: includes/class-zinn-translate-admin.php:582
+#: includes/class-zinn-translate-admin.php:570
+#: includes/class-zinn-translate-admin.php:589
 msgid "Save"
 msgstr "သိမ်းဆည်းပါ"
 
-#: includes/class-zinn-translate-admin.php:568
+#: includes/class-zinn-translate-admin.php:575
 msgid "Nothing translated yet. Publish a language and translation starts in the background."
 msgstr "ဘာမှ မဘာသာပြန်ရသေးပါ။ ဘာသာစကားတစ်ခုကို လွှင့်တင်လိုက်ပါ၊ နောက်ကွယ်တွင် ဘာသာပြန်ခြင်း စတင်ပါမည်။"
 
-#: includes/class-zinn-translate-admin.php:601
+#: includes/class-zinn-translate-admin.php:608
 msgid "These addresses are live. Open any of them to check it, and submit the sitemap index to Google Search Console."
 msgstr "ဤလိပ်စာများသည် တိုက်ရိုက်လွှင့်နေပြီဖြစ်သည်။ ၎င်းကို စစ်ဆေးရန် ၎င်းတို့အနက်မှ တစ်ခုခုကို ဖွင့်ပါ၊ ပြီးလျှင် ဆိုက်မြေပုံ အညွှန်းကို Google Search Console သို့ ပေးပို့ပါ။"
 
-#: includes/class-zinn-translate-admin.php:622
+#: includes/class-zinn-translate-admin.php:629
 msgid "You are not allowed to edit translations on this site."
 msgstr "ဤဆိုက်တွင် ဘာသာပြန်များကို တည်းဖြတ်ရန် သင့်တွင် ခွင့်ပြုချက်မရှိပါ။"
 
-#: includes/class-zinn-translate-admin.php:650
+#: includes/class-zinn-translate-admin.php:657
 msgid "Edited by you — kept"
 msgstr "သင် တည်းဖြတ်ထားသည် — သိမ်းဆည်းထားသည်"
 
-#: includes/class-zinn-translate-admin.php:652
+#: includes/class-zinn-translate-admin.php:659
 msgid "Source changed — will be redone"
 msgstr "ရင်းမြစ်ပြောင်းလဲသွားသည် — ထပ်မံလုပ်ဆောင်ပါမည်"
 
-#: includes/class-zinn-translate-admin.php:654
+#: includes/class-zinn-translate-admin.php:661
 msgid "Up to date"
 msgstr "နောက်ဆုံးပေါ်ဖြစ်သည်"
+
+#: includes/class-zinn-translate-banner.php:36
+msgctxt "language banner"
+msgid "Read this page in"
+msgstr "ဤစာမျက်နှာကို ဖတ်ရှုရန် ဘာသာစကား -"
+
+#: includes/class-zinn-translate-banner.php:37
+msgctxt "language banner"
+msgid "Close"
+msgstr "ပိတ်မည်"
 
 #: includes/class-zinn-translate-connection.php:58
 msgid "Connected"

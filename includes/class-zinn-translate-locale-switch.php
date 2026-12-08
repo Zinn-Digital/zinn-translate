@@ -122,7 +122,7 @@ final class Zinn_Translate_Locale_Switch {
 	 * @param string[] $locales Locales to choose from.
 	 * @return string The chosen locale, or an empty string.
 	 */
-	private static function pick( string $code, array $locales ): string {
+	public static function pick( string $code, array $locales ): string {
 		if ( in_array( $code, $locales, true ) ) {
 			return $code;
 		}

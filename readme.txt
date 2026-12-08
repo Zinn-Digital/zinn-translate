@@ -7,7 +7,7 @@ Tags: translation, multilingual, seo, hreflang, woocommerce
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 2.4.17
+Stable tag: 2.4.19
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -27,6 +27,7 @@ It translates what a visitor actually reads, which is more than a page's body te
 * **Hand edits that stick**: a corrected translation is never overwritten.
 * **SEO done for you**: reciprocal `hreflang`, per-language canonicals and sitemaps, `llms.txt`, and it works alongside Yoast SEO, Rank Math, All in One SEO and SEOPress.
 * **A language switcher** as a shortcode, block, widget or menu item, in six styles.
+* **A language suggestion banner** that offers a visitor their browser language, in that language, when the site publishes it.
 * **Fast by design**: translations are read from your own database, never fetched while a visitor waits.
 * **WP-CLI**: `wp zinn-translate status`, `inventory`, `run` and `sweep`.
 
@@ -161,6 +162,12 @@ No. With your own Google Gemini, DeepL or OpenAI key the plugin works on its own
 4. Per-language sitemaps and `llms.txt` addresses, with links to check them.
 
 == Changelog ==
+
+= 2.4.19 =
+* Language banner text comes from the plugin's own batched translated catalogues.
+
+= 2.4.18 =
+* A language suggestion banner offers a visitor their browser language, in that language, when the site publishes it.
 
 = 2.4.17 =
 * European Portuguese (pt_PT) is a supported language.
