@@ -82,6 +82,7 @@ final class Zinn_Translate_Queue {
 	public static function unschedule(): void {
 		wp_clear_scheduled_hook( self::SWEEP_HOOK );
 		wp_clear_scheduled_hook( self::HOOK );
+		wp_clear_scheduled_hook( Zinn_Translate_Served::HOOK );
 	}
 
 	/**

@@ -7,7 +7,7 @@ Tags: translation, multilingual, seo, hreflang, woocommerce
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 2.4.19
+Stable tag: 2.4.20
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -162,6 +162,9 @@ No. With your own Google Gemini, DeepL or OpenAI key the plugin works on its own
 4. Per-language sitemaps and `llms.txt` addresses, with links to check them.
 
 == Changelog ==
+
+= 2.4.20 =
+* The languages the dashboard publishes now sync every hour on their own, so the language banner and switcher follow a change made in the dashboard without anyone opening the settings page.
 
 = 2.4.19 =
 * Language banner text comes from the plugin's own batched translated catalogues.

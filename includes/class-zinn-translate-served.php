@@ -59,9 +59,27 @@ final class Zinn_Translate_Served {
 	 */
 	public function hooks(): void {
 		add_action( self::HOOK, array( __CLASS__, 'sync' ) );
+		add_action( 'init', array( __CLASS__, 'schedule' ), 20 );
 		add_action( 'add_option_' . Zinn_Translate_Options::OPTION, array( __CLASS__, 'connection_added' ), 20, 2 );
 		add_action( 'update_option_' . Zinn_Translate_Options::OPTION, array( __CLASS__, 'connection_changed' ), 20, 2 );
 		add_action( 'current_screen', array( __CLASS__, 'refresh_if_stale' ) );
+	}
+
+	/**
+	 * Keep the dashboard's answer fresh WITHOUT anyone opening a screen.
+	 *
+	 * ⛔⛔ A language switched on in the dashboard used to reach the site only when an
+	 * administrator opened this plugin's settings page (or on the hourly inventory sweep,
+	 * which stops early on a site that cannot translate). Visitors never saw the language
+	 * banner until then (found live 2026-12-08, Arabic proof). Its own hourly event, scheduled
+	 * from `init`, means the published set follows the platform with nobody logged in.
+	 *
+	 * @return void
+	 */
+	public static function schedule(): void {
+		if ( self::applies() && ! wp_next_scheduled( self::HOOK ) ) {
+			wp_schedule_event( time() + 60, 'hourly', self::HOOK );
+		}
 	}
 
 	/**
