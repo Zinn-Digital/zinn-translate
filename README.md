@@ -43,7 +43,7 @@ The listing is at https://wordpress.org/plugins/zinn-translate/. On a site we ho
 - **[zinn-reseller](https://github.com/Zinn-Digital/zinn-reseller-toolkit)** — Sell Zinn Digital® hosting from your own WordPress site — domain search, one-click client sign-in, and WooCommerce provisioning. · [Install from WordPress.org](https://wordpress.org/plugins/zinn-reseller/)
 - **[zinn-seo](https://github.com/Zinn-Digital/zinn-seo)** — Complete search engine and AI visibility optimisation for WordPress, built for speed: nothing added to your visitors' pages except the tags search engines read, every setting in one place, a guided setup, SEO roles, settings export and import, and AI agent (MCP) access to every setting.
 
-All of them are free to download from https://zinndigital.com/wordpress-plugins.
+All of them are free, and each has its zip attached to its latest release.
 
 ## Languages
 
