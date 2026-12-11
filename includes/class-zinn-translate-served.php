@@ -148,6 +148,22 @@ final class Zinn_Translate_Served {
 			Zinn_Translate_Status::record( $error );
 			return false;
 		}
+		self::apply_answer( $answer );
+		return true;
+	}
+
+	/**
+	 * Store the engine's answer; when it changes what is published, drop the rewrite rules AND
+	 * the page cache.
+	 *
+	 * ⛔ P5-118 (live 2026-12-11): the engine purges the cache when a language is switched on, but
+	 * this site learns of it up to an hour later; a visit to /de/ in between is a 404 the page
+	 * cache keeps serving after the language is real. The purge belongs here, where the set changes.
+	 *
+	 * @param array $answer `state` and `locales` as the engine answered.
+	 * @return bool True when the published set changed.
+	 */
+	public static function apply_answer( array $answer ): bool {
 		$before = Zinn_Translate_Options::locales();
 		update_option(
 			self::OPTION,
@@ -160,9 +176,12 @@ final class Zinn_Translate_Served {
 			false
 		);
 		Zinn_Translate_Options::flush();
-		if ( Zinn_Translate_Options::locales() !== $before ) {
-			delete_option( 'rewrite_rules' );
+		if ( Zinn_Translate_Options::locales() === $before ) {
+			return false;
 		}
+		delete_option( 'rewrite_rules' );
+		// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- LiteSpeed Cache's own documented purge hook.
+		do_action( 'litespeed_purge_all' );
 		return true;
 	}
 
