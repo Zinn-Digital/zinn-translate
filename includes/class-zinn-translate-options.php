@@ -270,8 +270,8 @@ final class Zinn_Translate_Options {
 		$source = self::source_locale();
 		$clean  = array();
 		foreach ( $raw as $code ) {
-			$code = strtolower( trim( (string) $code ) );
-			if ( '' !== $code && $code !== $source && Zinn_Translate_Locales::known( $code ) ) {
+			$code = Zinn_Translate_Locales::canonical( (string) $code );
+			if ( '' !== $code && $code !== $source ) {
 				$clean[] = $code;
 			}
 		}
@@ -290,12 +290,12 @@ final class Zinn_Translate_Options {
 	public static function source_locale(): string {
 		$configured = self::text( 'source_locale' );
 		if ( '' !== $configured && Zinn_Translate_Locales::known( $configured ) ) {
-			return $configured;
+			return Zinn_Translate_Locales::canonical( $configured );
 		}
 		$wp = strtolower( (string) get_locale() );
 		$wp = str_replace( '_', '-', $wp );
 		if ( Zinn_Translate_Locales::known( $wp ) ) {
-			return $wp;
+			return Zinn_Translate_Locales::canonical( $wp );
 		}
 		$base = explode( '-', $wp )[0];
 		return Zinn_Translate_Locales::known( $base ) ? $base : 'en';

@@ -118,7 +118,29 @@ final class Zinn_Translate_Locales {
 	 * @return bool True when the code is in the table.
 	 */
 	public static function known( string $code ): bool {
-		return isset( self::LANGUAGES[ $code ] );
+		return '' !== self::canonical( $code );
+	}
+
+	/**
+	 * The table's own spelling of a code, whatever case it arrived in.
+	 *
+	 * The ONE case-insensitive lookup. The table keys are mixed case (`pt-BR`, `pt-PT`)
+	 * while URLs, WordPress locales and the browser's `Accept-Language` are not, and a
+	 * `strtolower()` before an exact `isset` made every regional code unpublishable (the site
+	 * answered 404 for `/pt-br/`). Every caller that takes a code from outside goes through here.
+	 *
+	 * @param string $code A language code in any case.
+	 * @return string The key as the table spells it, or an empty string when unknown.
+	 */
+	public static function canonical( string $code ): string {
+		static $map = null;
+		if ( null === $map ) {
+			$map = array();
+			foreach ( array_keys( self::LANGUAGES ) as $key ) {
+				$map[ strtolower( (string) $key ) ] = (string) $key;
+			}
+		}
+		return $map[ strtolower( trim( $code ) ) ] ?? '';
 	}
 
 	/**

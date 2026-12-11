@@ -88,7 +88,7 @@ final class Zinn_Translate_Locale_Switch {
 		// unharmed — and that is exactly why it had to change: the idiom it carried
 		// (`sanitize_text_field()` on a URL) deletes every percent-encoded octet, and the next
 		// person to copy a working line copies the trap with it.
-		$first = strtolower( (string) strtok( ltrim( Zinn_Translate_Router::request_path(), '/' ), '/' ) );
+		$first = Zinn_Translate_Locales::canonical( (string) strtok( ltrim( Zinn_Translate_Router::request_path(), '/' ), '/' ) );
 		if ( '' === $first ) {
 			return '';
 		}

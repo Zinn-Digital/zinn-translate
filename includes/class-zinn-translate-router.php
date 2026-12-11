@@ -93,7 +93,7 @@ class Zinn_Translate_Router {
 			return '';
 		}
 		$locale = get_query_var( 'zinn_locale', '' );
-		return is_string( $locale ) ? $locale : '';
+		return is_string( $locale ) ? Zinn_Translate_Locales::canonical( $locale ) : '';
 	}
 
 	/**
@@ -109,7 +109,10 @@ class Zinn_Translate_Router {
 		// The alternation is built from validated codes only — `Options::locales()` refuses
 		// anything that is not in the generated language table, precisely because this value
 		// is interpolated into a regular expression that governs every URL on the site.
-		$alternation = implode( '|', array_map( 'preg_quote', $locales ) );
+		// The URL form is the table's spelling (`/pt-BR/`) but a visitor, a crawler or a link
+		// typed by hand says `/pt-br/`: `(?i:` matches both and `capture()` turns whatever
+		// matched back into the canonical code.
+		$alternation = '(?i:' . implode( '|', array_map( 'preg_quote', $locales ) ) . ')';
 
 		// ⛔ Two rules, and the order matters. The first sends `/fr/` to the front page; the
 		// second sends `/fr/anything/` to whatever `/anything/` would have been. Registering
@@ -157,7 +160,7 @@ class Zinn_Translate_Router {
 		if ( ! isset( $wp->query_vars['zinn_locale'] ) ) {
 			return;
 		}
-		$locale = (string) $wp->query_vars['zinn_locale'];
+		$locale = Zinn_Translate_Locales::canonical( (string) $wp->query_vars['zinn_locale'] );
 		$path   = isset( $wp->query_vars['zinn_path'] ) ? (string) $wp->query_vars['zinn_path'] : '';
 		unset( $wp->query_vars['zinn_path'] );
 
@@ -580,7 +583,7 @@ class Zinn_Translate_Router {
 	 * @return string The path without it, always starting with `/`.
 	 */
 	public static function strip_prefix( string $path, string $locale ): string {
-		if ( '' !== $locale && str_starts_with( $path, '/' . $locale ) ) {
+		if ( '' !== $locale && 0 === strncasecmp( $path, '/' . $locale, strlen( $locale ) + 1 ) ) {
 			$path = substr( $path, strlen( $locale ) + 1 );
 		}
 		return '' === $path ? '/' : '/' . ltrim( $path, '/' );

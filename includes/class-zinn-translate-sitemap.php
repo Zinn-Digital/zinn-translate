@@ -71,17 +71,17 @@ final class Zinn_Translate_Sitemap {
 		// precedence race with somebody else's plugin on somebody else's site.
 		add_rewrite_rule( '^zinn-sitemap-index\.xml$', 'index.php?zinn_sitemap=index', 'top' );
 		add_rewrite_rule(
-			'^zinn-sitemap-([a-z]{2,3}(?:-[a-z0-9]{2,8})?)\.xml$',
+			'^zinn-sitemap-([a-zA-Z]{2,3}(?:-[a-zA-Z0-9]{2,8})?)\.xml$',
 			'index.php?zinn_sitemap=$matches[1]',
 			'top'
 		);
 		add_rewrite_rule(
-			'^([a-z]{2,3}(?:-[a-z0-9]{2,8})?)/llms\.txt$',
+			'^([a-zA-Z]{2,3}(?:-[a-zA-Z0-9]{2,8})?)/llms\.txt$',
 			'index.php?zinn_llms=$matches[1]',
 			'top'
 		);
 		add_rewrite_rule(
-			'^([a-z]{2,3}(?:-[a-z0-9]{2,8})?)/llms-full\.txt$',
+			'^([a-zA-Z]{2,3}(?:-[a-zA-Z0-9]{2,8})?)/llms-full\.txt$',
 			'index.php?zinn_llms=$matches[1]&zinn_llms_full=1',
 			'top'
 		);
@@ -186,6 +186,7 @@ final class Zinn_Translate_Sitemap {
 			exit;
 		}
 
+		$which = Zinn_Translate_Locales::canonical( $which );
 		if ( ! in_array( $which, $locales, true ) ) {
 			// ⛔ 404 for a language the site does not publish, rather than an empty sitemap.
 			// An empty but valid sitemap tells a crawler "this language has no pages", which
@@ -246,7 +247,7 @@ final class Zinn_Translate_Sitemap {
 		// this request is for fixes it from either route and does not depend on rule order,
 		// which is the kind of thing that changes when somebody adds a third rewrite rule.
 		$from_router = Zinn_Translate_Router::current();
-		$code        = '' !== $from_router ? $from_router : ( 'source' === $locale ? '' : $locale );
+		$code        = '' !== $from_router ? $from_router : ( 'source' === $locale ? '' : Zinn_Translate_Locales::canonical( $locale ) );
 		if ( '' !== $code && ! in_array( $code, Zinn_Translate_Options::locales(), true ) ) {
 			status_header( 404 );
 			exit;
