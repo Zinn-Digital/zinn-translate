@@ -69,6 +69,48 @@ class Zinn_Translate_Router {
 		add_filter( 'post_type_link', array( $this, 'localise_permalink' ), 20, 2 );
 		add_filter( 'term_link', array( $this, 'localise_term_link' ), 20, 3 );
 		add_filter( 'home_url', array( $this, 'localise_home_url' ), 20, 2 );
+		// ⛔ D106502: core builds the .htaccess block from `home_url()`, which the filter above
+		// localises inside a translated request. A hard flush there writes `RewriteBase /fr/`
+		// and every pretty URL and the REST API answer Apache's 500 (Tranzly D106501).
+		add_filter( 'mod_rewrite_rules', array( __CLASS__, 'filter_mod_rewrite_rules' ), PHP_INT_MAX, 1 );
+	}
+
+	/**
+	 * `mod_rewrite_rules`: write the block for the site's REAL home, never a language home.
+	 *
+	 * @param mixed $rules The block core built.
+	 * @return mixed
+	 */
+	public static function filter_mod_rewrite_rules( $rules ) {
+		if ( ! is_string( $rules ) || '' === $rules ) {
+			return $rules;
+		}
+		$filtered = (string) wp_parse_url( home_url(), PHP_URL_PATH );
+		$real     = (string) wp_parse_url( (string) get_option( 'home' ), PHP_URL_PATH );
+		return self::unlocalise_rewrite_rules( $rules, $filtered, $real );
+	}
+
+	/**
+	 * Put the real home root back into a rewrite block built for a language home. Pure.
+	 *
+	 * @param string $rules    The block.
+	 * @param string $filtered The path `home_url()` gave while it was built (e.g. `/fr`).
+	 * @param string $real     The path of the `home` option (e.g. `` or `/blog`).
+	 * @return string
+	 */
+	public static function unlocalise_rewrite_rules( string $rules, string $filtered, string $real ): string {
+		$filtered = '/' . trim( $filtered, '/' ) . '/';
+		$real     = '/' . trim( $real, '/' ) . '/';
+		$filtered = '//' === $filtered ? '/' : $filtered;
+		$real     = '//' === $real ? '/' : $real;
+		if ( $filtered === $real ) {
+			return $rules;
+		}
+		return str_replace(
+			array( "RewriteBase {$filtered}\n", "RewriteRule . {$filtered}index.php [L]\n" ),
+			array( "RewriteBase {$real}\n", "RewriteRule . {$real}index.php [L]\n" ),
+			$rules
+		);
 	}
 
 	/**
