@@ -7,7 +7,7 @@ Tags: translation, multilingual, seo, hreflang, woocommerce
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 2.4.25
+Stable tag: 2.4.26
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -162,6 +162,9 @@ No. With your own Google Gemini, DeepL or OpenAI key the plugin works on its own
 4. Per-language sitemaps and `llms.txt` addresses, with links to check them.
 
 == Changelog ==
+
+= 2.4.26 =
+* The marketplace offer in the Zinn® panel now opens Zinn Hub®, where the marketplace lives.
 
 = 2.4.25 =
 * Pretty addresses and the REST API no longer break after a rewrite flush during a visit in another language: the .htaccess block is always written for the site's real home (was e.g. RewriteBase /fr/, every pretty address answered 500).
