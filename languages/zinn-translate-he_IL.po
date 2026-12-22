@@ -645,21 +645,93 @@ msgstr "אחסון Zinn® עבור WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, גיבויים יומיים, הגירה בחינם ולוח בקרה שנבנה עבור אנשים שמנהלים יותר מאתר אחד."
 
-#: includes/class-zinn-translate-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "השוק של Zinn®"
+#: includes/class-zinn-translate-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: קנייה ומכירה של אתרי אינטרנט"
 
-#: includes/class-zinn-translate-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "קנו ומכרו אתרים מבוססים, דומיינים ומיקומי קישורים, כאשר הכסף שמור בבטחה עד ששני הצדדים מרוצים."
+#: includes/class-zinn-translate-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "קנו ומכרו אתרי אינטרנט מבוססים, עסקים מקוונים ודומיינים ב-Zinn Hub®."
 
-#: includes/class-zinn-translate-promo.php:617
+#: includes/class-zinn-translate-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — שכרו אנשים שמתפרנסים מזה"
 
-#: includes/class-zinn-translate-promo.php:618
+#: includes/class-zinn-translate-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "זירת המסחר הגלובלית שלנו לפרילנסרים: עיינו ביותר מ-10,000 שירותים מוכנים מאת כותבים, מעצבים, מפתחים ומומחי קידום אתרים (SEO), או פרסמו פרויקט ואפשרו להם להגיש הצעות."
+
+#: includes/class-zinn-translate-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "טייס אוטומטי של SEO: קידום אתרים שנעשה עבורכם"
+
+#: includes/class-zinn-translate-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "רשומות, פוסטים של אורחים, קישורים ודוחות חודשיים, מנוהלים עבורכם."
+
+#: includes/class-zinn-translate-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "ניטור נראות של AI"
+
+#: includes/class-zinn-translate-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "בדקו אם ChatGPT, Gemini ועוזרי AI אחרים ממליצים על האתר שלכם, ומה יש לתקן."
+
+#: includes/class-zinn-translate-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "טייס אוטומטי של RankLume SEO"
+
+#: includes/class-zinn-translate-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "קידום אתרים (SEO) ונראות ב-AI המבוצעים במלואם עבורך: רישומים, קישורים ואזכורים ב-AI. מתאים לכל נישה."
+
+#: includes/class-zinn-translate-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-translate-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "קמפיינים של AI עבור דוא״ל, SMS ו-WhatsApp, כל איש קשר בשפה שלו בשעה הטובה ביותר עבורו."
+
+#: includes/class-zinn-translate-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-translate-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "תכננו, כתבו ופרסמו פוסטים בכל רשת חברתית מתוך לוח שנה אחד, בעזרת בינה מלאכותית."
+
+#: includes/class-zinn-translate-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-translate-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "אחסון אפליקציות בחינם: פרוס מאגר Git או קונטיינר לכתובת HTTPS פעילה עם דומיין משלך."
+
+#: includes/class-zinn-translate-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "שרתי ענן של Zinn®"
+
+#: includes/class-zinn-translate-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "שרתי ענן עם גישת root, חומת אש והגנת DDoS."
+
+#: includes/class-zinn-translate-promo.php:685
+msgid "Zinn® domains"
+msgstr "דומיינים של Zinn®"
+
+#: includes/class-zinn-translate-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "רשמו והעבירו דומיינים, עם ניהול ה-DNS באותו מקום."
+
+#: includes/class-zinn-translate-promo.php:690
+msgid "Best Launch Directories"
+msgstr "התיקיות הטובות ביותר להפעלה"
+
+#: includes/class-zinn-translate-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "כל ספריית השקה בטבלה אחת, עם Domain Rating, תנועה, תמחור וסוג קישור."
 
 #: includes/class-zinn-translate-prompt.php:211
 msgid "The API key was rejected. Check that it is still valid and has translation access, then save it again."

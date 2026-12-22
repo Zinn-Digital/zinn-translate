@@ -644,21 +644,93 @@ msgstr "Martigelinta Zinn® ee loogu talagalay WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, kaydinta maalinlaha ah, wareejinta bilaashka ah iyo qaybta koontaroolka oo loo dhisay dadka maamula wax ka badan hal goob."
 
-#: includes/class-zinn-translate-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Suuqa Zinn®"
+#: includes/class-zinn-translate-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: iibso oo iibi bogagga internetka"
 
-#: includes/class-zinn-translate-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Iibso oo iibi goobaha dhisan, magacyada domain-ka iyo meelaynta xiriiriyaha, iyadoo lacagta si ammaan ah loo hayo ilaa labada dhinacba ay ku qancaan."
+#: includes/class-zinn-translate-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Ku iibso oo ku iibi bogagga internetka ee dhisan, meheradaha khadka tooska ah iyo domenyada Zinn Hub®."
 
-#: includes/class-zinn-translate-promo.php:617
+#: includes/class-zinn-translate-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — shaqaalayso dad ay tani shaqadooda tahay"
 
-#: includes/class-zinn-translate-promo.php:618
+#: includes/class-zinn-translate-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Suuqayada xorta ah ee caalamiga ah: baadh in ka badan 10,000 oo adeegyo diyaarsan oo ka yimid qorayaal, nashqadeeyayaal, sameeyayaal barnaamijyo iyo khubarada SEO, ama dheji mashruuc oo u oggolow inay dalab ku soo gudbiyaan."
+
+#: includes/class-zinn-translate-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO Autopilot: SEO laguu diyaariyay adiga"
+
+#: includes/class-zinn-translate-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Liisaska, qoraallada martida, xiriirinta iyo warbixinnada bishii, adigaa lagaa maaraynayaa."
+
+#: includes/class-zinn-translate-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "Kormeerka muuqashada AI"
+
+#: includes/class-zinn-translate-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "Eeg bal in ChatGPT, Gemini iyo kaaliyayaasha kale ee AI ay ku talinayaan boggaaga, iyo waxa u baahan in la saxo."
+
+#: includes/class-zinn-translate-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO Duuliye toos ah"
+
+#: includes/class-zinn-translate-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "SEO iyo muuqashada AI oo si buuxda loogu diyaariyay: liisaska, xiriirinta iyo xusidda AI. Qayb kasta oo ganacsi ah waa la soo dhoweynayaa."
+
+#: includes/class-zinn-translate-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-translate-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "Ololaha AI ee iimayl, SMS iyo WhatsApp, xiriir kasta oo ku qoran luqaddiisa xilliga ugu habboon."
+
+#: includes/class-zinn-translate-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-translate-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "Ku qorshee, qor oo ku daabac qoraallada bar kasta oo xiriir bulsho hal jadwal dhexdiisa, adigoo adeegsanaya AI."
+
+#: includes/class-zinn-translate-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-translate-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "App martigelinta oo bilaash ah: ku daabac Git repo ama weel cinwaan HTTPS toos ah oo wata domain-kaaga."
+
+#: includes/class-zinn-translate-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Adeeg bixiyeyaasha daruuraha Zinn®"
+
+#: includes/class-zinn-translate-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "Adeeg bixiyeyaasha daruuraha oo leh gelitaanka root, darbbiga dabka iyo difaaca DDoS."
+
+#: includes/class-zinn-translate-promo.php:685
+msgid "Zinn® domains"
+msgstr "Domenyada Zinn®"
+
+#: includes/class-zinn-translate-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "Diiwaangeli oo wareeji domenyada, adoo DNS-ka ka maamulaya isla goobta."
+
+#: includes/class-zinn-translate-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Fayl-galka Furitaanka ee ugu Fiican"
+
+#: includes/class-zinn-translate-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Buug-hagaajiyaha bilowga kasta oo ku jira hal miis, oo wata Domain Rating, taraafikada, qiimaha iyo nooca xiriirinta."
 
 #: includes/class-zinn-translate-prompt.php:211
 msgid "The API key was rejected. Check that it is still valid and has translation access, then save it again."
