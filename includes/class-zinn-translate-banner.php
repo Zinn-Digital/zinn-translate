@@ -26,12 +26,33 @@ final class Zinn_Translate_Banner {
 
 	public const CONTEXT = 'language banner';
 
+	/** The offer, in English: the msgid every catalogue is keyed on. */
+	public const OFFER = 'Read this page in';
+
+	/** The close label, in English: the msgid every catalogue is keyed on. */
+	public const CLOSE = 'Close';
+
 	/**
-	 * The two strings, as gettext sees them (this is what `wp i18n make-pot` extracts).
+	 * The two strings in ENGLISH, the catalogue keys.
+	 *
+	 * ⛔ Never _x() here. On a site whose own language is not English, _x() has already
+	 * translated them into THAT language, so no catalogue key matched and every visitor was
+	 * offered the site's language instead of their own (ANS-127, zinnfloodtest.click, Arabic
+	 * site: a German offer in Arabic inside lang="de"). The _x() calls in gettext_strings()
+	 * exist only so `wp i18n make-pot` extracts them.
 	 *
 	 * @return array{0: string, 1: string} The offer and the close label, in English.
 	 */
 	public static function source(): array {
+		return array( self::OFFER, self::CLOSE );
+	}
+
+	/**
+	 * The same two strings as gettext sees them; this is what `wp i18n make-pot` extracts.
+	 *
+	 * @return array{0: string, 1: string} The offer and the close label in the site's language.
+	 */
+	public static function gettext_strings(): array {
 		return array(
 			_x( 'Read this page in', 'language banner', 'zinn-translate' ),
 			_x( 'Close', 'language banner', 'zinn-translate' ),
