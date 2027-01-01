@@ -499,12 +499,12 @@ msgstr "Эх үүсвэр өөрчлөгдсөн — дахин хийгдэнэ
 msgid "Up to date"
 msgstr "Хамгийн сүүлийн хувилбар гарсан"
 
-#: includes/class-zinn-translate-banner.php:36
+#: includes/class-zinn-translate-banner.php:57
 msgctxt "language banner"
 msgid "Read this page in"
 msgstr "Энэ хуудсыг дараах хэлээр унших:"
 
-#: includes/class-zinn-translate-banner.php:37
+#: includes/class-zinn-translate-banner.php:58
 msgctxt "language banner"
 msgid "Close"
 msgstr "Хаах"
@@ -705,8 +705,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-translate-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Үнэгүй апп хостинг: өөрийн домэйн бүхий шууд HTTPS хаяг руу Git репо эсвэл контейнерийг байрлуулна уу."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Апп хостинг: Git репозитор эсвэл контейнерийг ажиллаж буй HTTPS хаяг дээр онлайнаар байршуулна уу. Таны эхний апп үнэгүй."
 
 #: includes/class-zinn-translate-promo.php:680
 msgid "Zinn® cloud servers"

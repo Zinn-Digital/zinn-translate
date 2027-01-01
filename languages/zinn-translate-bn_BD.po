@@ -499,12 +499,12 @@ msgstr "উৎস পরিবর্তিত হয়েছে — পুন�
 msgid "Up to date"
 msgstr "আপ টু ডেট"
 
-#: includes/class-zinn-translate-banner.php:36
+#: includes/class-zinn-translate-banner.php:57
 msgctxt "language banner"
 msgid "Read this page in"
 msgstr "এই পাতাটি পড়ুন এই ভাষায়:"
 
-#: includes/class-zinn-translate-banner.php:37
+#: includes/class-zinn-translate-banner.php:58
 msgctxt "language banner"
 msgid "Close"
 msgstr "বন্ধ করুন"
@@ -705,8 +705,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-translate-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "বিনামূল্যে অ্যাপ হোস্টিং: আপনার নিজস্ব ডোমেন সহ একটি লাইভ HTTPS ঠিকানায় একটি Git সংগ্রহস্থল বা কন্টেইনার স্থাপন করুন।"
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "অ্যাপ হোস্টিং: একটি লাইভ HTTPS ঠিকানায় একটি Git রিপো বা কন্টেইনার অনলাইনে রাখুন। আপনার প্রথম অ্যাপ বিনামূল্যে।"
 
 #: includes/class-zinn-translate-promo.php:680
 msgid "Zinn® cloud servers"

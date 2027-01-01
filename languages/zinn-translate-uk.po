@@ -502,12 +502,12 @@ msgstr "Джерело змінено — буде виконано знову"
 msgid "Up to date"
 msgstr "Оновлено"
 
-#: includes/class-zinn-translate-banner.php:36
+#: includes/class-zinn-translate-banner.php:57
 msgctxt "language banner"
 msgid "Read this page in"
 msgstr "Читати цю сторінку мовою:"
 
-#: includes/class-zinn-translate-banner.php:37
+#: includes/class-zinn-translate-banner.php:58
 msgctxt "language banner"
 msgid "Close"
 msgstr "Закрити"
@@ -708,8 +708,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-translate-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Безкоштовний хостинг застосунків: розгорніть репозиторій Git або контейнер на активній HTTPS-адресі з власним доменом."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Хостинг застосунку: розмістіть репозиторій Git або контейнер в інтернеті за активною адресою HTTPS. Ваш перший застосунок безкоштовний."
 
 #: includes/class-zinn-translate-promo.php:680
 msgid "Zinn® cloud servers"

@@ -498,12 +498,12 @@ msgstr "Sumber berubah — akan dibuat semula"
 msgid "Up to date"
 msgstr "Terkini"
 
-#: includes/class-zinn-translate-banner.php:36
+#: includes/class-zinn-translate-banner.php:57
 msgctxt "language banner"
 msgid "Read this page in"
 msgstr "Baca halaman ini dalam"
 
-#: includes/class-zinn-translate-banner.php:37
+#: includes/class-zinn-translate-banner.php:58
 msgctxt "language banner"
 msgid "Close"
 msgstr "Tutup"
@@ -704,8 +704,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-translate-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Pengehosan aplikasi percuma: pasang repositori Git atau kontena ke alamat HTTPS langsung dengan domain anda sendiri."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Pengehosan aplikasi: letakkan repo Git atau kontena dalam talian pada alamat HTTPS langsung. Aplikasi pertama anda adalah percuma."
 
 #: includes/class-zinn-translate-promo.php:680
 msgid "Zinn® cloud servers"

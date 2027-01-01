@@ -499,12 +499,12 @@ msgstr "మూలం మార్చబడింది — మళ్లీ చ�
 msgid "Up to date"
 msgstr "తాజా స్థితిలో ఉంది"
 
-#: includes/class-zinn-translate-banner.php:36
+#: includes/class-zinn-translate-banner.php:57
 msgctxt "language banner"
 msgid "Read this page in"
 msgstr "ఈ పేజీని ఈ భాషలో చదవండి:"
 
-#: includes/class-zinn-translate-banner.php:37
+#: includes/class-zinn-translate-banner.php:58
 msgctxt "language banner"
 msgid "Close"
 msgstr "మూసివేయి"
@@ -705,8 +705,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-translate-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "ఉచిత యాప్ హోస్టింగ్: మీ స్వంత డొమైన్‌తో లైవ్ HTTPS చిరునామాకు Git రిపో లేదా కంటైనర్‌ను అమలు చేయండి."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "యాప్ హోస్టింగ్: లైవ్ HTTPS చిరునామాలో Git రెపో లేదా కంటైనర్‌ను ఆన్‌లైన్‌లో ఉంచండి. మీ మొదటి యాప్ ఉచితం."
 
 #: includes/class-zinn-translate-promo.php:680
 msgid "Zinn® cloud servers"

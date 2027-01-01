@@ -500,12 +500,12 @@ msgstr "Source modifiée — sera refait"
 msgid "Up to date"
 msgstr "À jour"
 
-#: includes/class-zinn-translate-banner.php:36
+#: includes/class-zinn-translate-banner.php:57
 msgctxt "language banner"
 msgid "Read this page in"
 msgstr "Lire cette page en"
 
-#: includes/class-zinn-translate-banner.php:37
+#: includes/class-zinn-translate-banner.php:58
 msgctxt "language banner"
 msgid "Close"
 msgstr "Fermer"
@@ -706,8 +706,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-translate-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Hébergement d’application gratuit : déployez un dépôt Git ou un conteneur vers une adresse HTTPS active avec votre propre domaine."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Hébergement d’application : mettez en ligne un dépôt Git ou un conteneur à une adresse HTTPS active. Votre première application est gratuite."
 
 #: includes/class-zinn-translate-promo.php:680
 msgid "Zinn® cloud servers"
